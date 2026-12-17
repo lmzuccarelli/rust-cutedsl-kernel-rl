@@ -1,0 +1,465 @@
+{
+  "vendor": "nvidia",
+  "product": "NVIDIA GB10",
+  "profiler": "ncu",
+  "profiler_version": "NVIDIA (R) Nsight Compute Command Line Profiler Copyright (c) 2018-2026 NVIDIA Corporation Version 2026.3.1.0 (build 38829034) (public-release)",
+  "preset": "detailed",
+  "metrics": [
+    {
+      "name": "DRAM Frequency",
+      "value": 7.29,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "SM Frequency",
+      "value": 1.84,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Elapsed Cycles",
+      "value": 851312.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 68.89,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "DRAM Throughput",
+      "value": 27.12,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Duration",
+      "value": 463.55,
+      "unit": "us",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "L1/TEX Cache Throughput",
+      "value": 75.12,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "L2 Cache Throughput",
+      "value": 30.5,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "SM Active Cycles",
+      "value": 784103.75,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Compute (SM) Throughput",
+      "value": 52.86,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Executed Ipc Active",
+      "value": 1.92,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Executed Ipc Elapsed",
+      "value": 1.76,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Issue Slots Busy",
+      "value": 44.09,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Issued Ipc Active",
+      "value": 1.92,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "SM Busy",
+      "value": 44.09,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Local Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Local Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "L2 Sector Promotion Misses",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Shared Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Shared Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 94.92,
+      "unit": "Gbyte/s",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Mem Busy",
+      "value": 68.89,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Max Bandwidth",
+      "value": 56.96,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "L1/TEX Hit Rate",
+      "value": 7.09,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "L2 Persisting Size",
+      "value": 442.37,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "L2 Compression Success Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "L2 Compression Ratio",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "L2 Compression Input Sectors",
+      "value": 0.0,
+      "unit": "sector",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "L2 Hit Rate",
+      "value": 72.25,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Mem Pipes Busy",
+      "value": 52.86,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Block Size",
+      "value": 256.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Grid Size",
+      "value": 256.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Registers Per Thread",
+      "value": 80.0,
+      "unit": "register/thread",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Shared Memory Configuration Size",
+      "value": 65.54,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Driver Shared Memory Per Block",
+      "value": 1.02,
+      "unit": "Kbyte/block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Dynamic Shared Memory Per Block",
+      "value": 8.19,
+      "unit": "Kbyte/block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Static Shared Memory Per Block",
+      "value": 0.0,
+      "unit": "byte/block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "# SMs",
+      "value": 28.0,
+      "unit": "SM",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Stack Size",
+      "value": 1024.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Threads",
+      "value": 65536.0,
+      "unit": "thread",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "# TPCs",
+      "value": 14.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Uses Green Context",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Waves Per SM",
+      "value": 3.05,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Block Limit SM",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Block Limit Registers",
+      "value": 3.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Block Limit Shared Mem",
+      "value": 7.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Block Limit Warps",
+      "value": 6.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Theoretical Active Warps per SM",
+      "value": 24.0,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Theoretical Occupancy",
+      "value": 50.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Achieved Occupancy",
+      "value": 45.53,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Achieved Active Warps Per SM",
+      "value": 21.85,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Average DRAM Active Cycles",
+      "value": 916704.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Total DRAM Elapsed Cycles",
+      "value": 20284416.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Average L1 Active Cycles",
+      "value": 784103.75,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Total L1 Elapsed Cycles",
+      "value": 23941550.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Average L2 Active Cycles",
+      "value": 752716.83,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Total L2 Elapsed Cycles",
+      "value": 14513850.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Average SM Active Cycles",
+      "value": 784103.75,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Total SM Elapsed Cycles",
+      "value": 23941550.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Average SMSP Active Cycles",
+      "value": 783012.93,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Total SMSP Elapsed Cycles",
+      "value": 95766200.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Branch Instructions Ratio",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Branch Instructions",
+      "value": 133120.0,
+      "unit": "inst",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Branch Efficiency",
+      "value": 100.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    },
+    {
+      "name": "Avg. Divergent Branches",
+      "value": 0.0,
+      "unit": "branches",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_square_gemm_kernel_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_tensorptrf32gmemo1024102410241_64_64_16_4_4_0"
+    }
+  ],
+  "warnings": []
+}

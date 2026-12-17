@@ -1,0 +1,2740 @@
+{
+  "vendor": "nvidia",
+  "product": "NVIDIA GB10",
+  "profiler": "ncu",
+  "profiler_version": "NVIDIA (R) Nsight Compute Command Line Profiler Copyright (c) 2018-2026 NVIDIA Corporation Version 2026.3.1.0 (build 38829034) (public-release)",
+  "preset": "detailed",
+  "metrics": [
+    {
+      "name": "DRAM Frequency",
+      "value": 7.29,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "SM Frequency",
+      "value": 1.83,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Elapsed Cycles",
+      "value": 224054.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 30.97,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "DRAM Throughput",
+      "value": 30.55,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Duration",
+      "value": 122.11,
+      "unit": "us",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "L1/TEX Cache Throughput",
+      "value": 22.05,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "L2 Cache Throughput",
+      "value": 30.97,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "SM Active Cycles",
+      "value": 169809.61,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Compute (SM) Throughput",
+      "value": 33.15,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Executed Ipc Active",
+      "value": 0.28,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Executed Ipc Elapsed",
+      "value": 0.21,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Issue Slots Busy",
+      "value": 5.28,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Issued Ipc Active",
+      "value": 0.28,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "SM Busy",
+      "value": 33.15,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Local Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Local Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "L2 Sector Promotion Misses",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Shared Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Shared Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 106.95,
+      "unit": "Gbyte/s",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Mem Busy",
+      "value": 30.97,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Max Bandwidth",
+      "value": 30.55,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "L1/TEX Hit Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "L2 Persisting Size",
+      "value": 442.37,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "L2 Compression Success Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "L2 Compression Ratio",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "L2 Compression Input Sectors",
+      "value": 0.0,
+      "unit": "sector",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "L2 Hit Rate",
+      "value": 77.17,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Mem Pipes Busy",
+      "value": 8.73,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Block Size",
+      "value": 128.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Grid Size",
+      "value": 64.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Registers Per Thread",
+      "value": 246.0,
+      "unit": "register/thread",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Shared Memory Configuration Size",
+      "value": 102.4,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Driver Shared Memory Per Block",
+      "value": 1.02,
+      "unit": "Kbyte/block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Dynamic Shared Memory Per Block",
+      "value": 65.54,
+      "unit": "Kbyte/block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Static Shared Memory Per Block",
+      "value": 0.0,
+      "unit": "byte/block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "# SMs",
+      "value": 28.0,
+      "unit": "SM",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Stack Size",
+      "value": 1024.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Threads",
+      "value": 8192.0,
+      "unit": "thread",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "# TPCs",
+      "value": 14.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Uses Green Context",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Waves Per SM",
+      "value": 2.29,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Block Limit SM",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Block Limit Registers",
+      "value": 2.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Block Limit Shared Mem",
+      "value": 1.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Block Limit Warps",
+      "value": 12.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Theoretical Active Warps per SM",
+      "value": 4.0,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Theoretical Occupancy",
+      "value": 8.33,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Achieved Occupancy",
+      "value": 8.34,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Achieved Active Warps Per SM",
+      "value": 4.0,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Average DRAM Active Cycles",
+      "value": 272072.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Total DRAM Elapsed Cycles",
+      "value": 5343232.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Average L1 Active Cycles",
+      "value": 169809.61,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Total L1 Elapsed Cycles",
+      "value": 6326340.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Average L2 Active Cycles",
+      "value": 151669.44,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Total L2 Elapsed Cycles",
+      "value": 3820770.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Average SM Active Cycles",
+      "value": 169809.61,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Total SM Elapsed Cycles",
+      "value": 6326340.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Average SMSP Active Cycles",
+      "value": 169638.19,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Total SMSP Elapsed Cycles",
+      "value": 25305360.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Branch Instructions Ratio",
+      "value": 0.01,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Branch Instructions",
+      "value": 9472.0,
+      "unit": "inst",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Branch Efficiency",
+      "value": 100.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "Avg. Divergent Branches",
+      "value": 0.0,
+      "unit": "branches",
+      "source": "ncu",
+      "kernel": "kernel_cutlass_kernel___main__TensorOpGemm_object_at__tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf16gmemalign16odiv81i64div8i64div8_tensorptrf32gmemalign16odiv4i64div41i64div4_S_0"
+    },
+    {
+      "name": "DRAM Frequency",
+      "value": 7.28,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "SM Frequency",
+      "value": 1.83,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Elapsed Cycles",
+      "value": 43202.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 73.47,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "DRAM Throughput",
+      "value": 73.47,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Duration",
+      "value": 23.62,
+      "unit": "us",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L1/TEX Cache Throughput",
+      "value": 26.27,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Cache Throughput",
+      "value": 27.22,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "SM Active Cycles",
+      "value": 37101.07,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Compute (SM) Throughput",
+      "value": 34.23,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Executed Ipc Active",
+      "value": 1.51,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Executed Ipc Elapsed",
+      "value": 1.36,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Issue Slots Busy",
+      "value": 34.23,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Issued Ipc Active",
+      "value": 1.52,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "SM Busy",
+      "value": 34.23,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Local Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Local Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Sector Promotion Misses",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Shared Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Shared Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 256.9,
+      "unit": "Gbyte/s",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Mem Busy",
+      "value": 27.22,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Max Bandwidth",
+      "value": 73.47,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L1/TEX Hit Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Persisting Size",
+      "value": 442.37,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Compression Success Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Compression Ratio",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Compression Input Sectors",
+      "value": 0.0,
+      "unit": "sector",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Hit Rate",
+      "value": 67.1,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Mem Pipes Busy",
+      "value": 15.66,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Block Size",
+      "value": 128.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Grid Size",
+      "value": 2048.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Registers Per Thread",
+      "value": 31.0,
+      "unit": "register/thread",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Shared Memory Configuration Size",
+      "value": 16.38,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Driver Shared Memory Per Block",
+      "value": 1.02,
+      "unit": "Kbyte/block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Dynamic Shared Memory Per Block",
+      "value": 0.0,
+      "unit": "byte/block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Static Shared Memory Per Block",
+      "value": 0.0,
+      "unit": "byte/block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "# SMs",
+      "value": 28.0,
+      "unit": "SM",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Stack Size",
+      "value": 1024.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Threads",
+      "value": 262144.0,
+      "unit": "thread",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "# TPCs",
+      "value": 14.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Uses Green Context",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Waves Per SM",
+      "value": 6.1,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Block Limit SM",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Block Limit Registers",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Block Limit Shared Mem",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Block Limit Warps",
+      "value": 12.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Theoretical Active Warps per SM",
+      "value": 48.0,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Theoretical Occupancy",
+      "value": 100.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Achieved Occupancy",
+      "value": 94.63,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Achieved Active Warps Per SM",
+      "value": 45.42,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Average DRAM Active Cycles",
+      "value": 126394.67,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Total DRAM Elapsed Cycles",
+      "value": 1032192.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Average L1 Active Cycles",
+      "value": 37101.07,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Total L1 Elapsed Cycles",
+      "value": 1151202.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Average L2 Active Cycles",
+      "value": 34638.72,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Total L2 Elapsed Cycles",
+      "value": 736740.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Average SM Active Cycles",
+      "value": 37101.07,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Total SM Elapsed Cycles",
+      "value": 1151202.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Average SMSP Active Cycles",
+      "value": 37097.86,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Total SMSP Elapsed Cycles",
+      "value": 4604808.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Branch Instructions Ratio",
+      "value": 0.32,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Branch Instructions",
+      "value": 499712.0,
+      "unit": "inst",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Branch Efficiency",
+      "value": 100.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Avg. Divergent Branches",
+      "value": 0.0,
+      "unit": "branches",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "DRAM Frequency",
+      "value": 7.28,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "SM Frequency",
+      "value": 1.83,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Elapsed Cycles",
+      "value": 43585.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 73.21,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "DRAM Throughput",
+      "value": 73.21,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Duration",
+      "value": 23.84,
+      "unit": "us",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L1/TEX Cache Throughput",
+      "value": 26.15,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Cache Throughput",
+      "value": 26.99,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "SM Active Cycles",
+      "value": 37410.82,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Compute (SM) Throughput",
+      "value": 34.07,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Executed Ipc Active",
+      "value": 1.49,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Executed Ipc Elapsed",
+      "value": 1.35,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Issue Slots Busy",
+      "value": 34.07,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Issued Ipc Active",
+      "value": 1.5,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "SM Busy",
+      "value": 34.07,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Local Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Local Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Sector Promotion Misses",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Shared Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Shared Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 255.86,
+      "unit": "Gbyte/s",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Mem Busy",
+      "value": 26.99,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Max Bandwidth",
+      "value": 73.21,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L1/TEX Hit Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Persisting Size",
+      "value": 442.37,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Compression Success Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Compression Ratio",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Compression Input Sectors",
+      "value": 0.0,
+      "unit": "sector",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "L2 Hit Rate",
+      "value": 67.02,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Mem Pipes Busy",
+      "value": 15.58,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Block Size",
+      "value": 128.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Grid Size",
+      "value": 2048.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Registers Per Thread",
+      "value": 31.0,
+      "unit": "register/thread",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Shared Memory Configuration Size",
+      "value": 16.38,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Driver Shared Memory Per Block",
+      "value": 1.02,
+      "unit": "Kbyte/block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Dynamic Shared Memory Per Block",
+      "value": 0.0,
+      "unit": "byte/block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Static Shared Memory Per Block",
+      "value": 0.0,
+      "unit": "byte/block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "# SMs",
+      "value": 28.0,
+      "unit": "SM",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Stack Size",
+      "value": 1024.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Threads",
+      "value": 262144.0,
+      "unit": "thread",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "# TPCs",
+      "value": 14.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Uses Green Context",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Waves Per SM",
+      "value": 6.1,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Block Limit SM",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Block Limit Registers",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Block Limit Shared Mem",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Block Limit Warps",
+      "value": 12.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Theoretical Active Warps per SM",
+      "value": 48.0,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Theoretical Occupancy",
+      "value": 100.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Achieved Occupancy",
+      "value": 93.69,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Achieved Active Warps Per SM",
+      "value": 44.97,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Average DRAM Active Cycles",
+      "value": 127077.33,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Total DRAM Elapsed Cycles",
+      "value": 1041408.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Average L1 Active Cycles",
+      "value": 37410.82,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Total L1 Elapsed Cycles",
+      "value": 1156454.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Average L2 Active Cycles",
+      "value": 35203.22,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Total L2 Elapsed Cycles",
+      "value": 743292.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Average SM Active Cycles",
+      "value": 37410.82,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Total SM Elapsed Cycles",
+      "value": 1156454.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Average SMSP Active Cycles",
+      "value": 37327.35,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Total SMSP Elapsed Cycles",
+      "value": 4625816.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Branch Instructions Ratio",
+      "value": 0.32,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Branch Instructions",
+      "value": 499712.0,
+      "unit": "inst",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Branch Efficiency",
+      "value": 100.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "Avg. Divergent Branches",
+      "value": 0.0,
+      "unit": "branches",
+      "source": "ncu",
+      "kernel": "void at::unrolled_elementwise_kernel<at::direct_copy_kernel_cuda(at::TensorIteratorBase &)::[lambda() (instance 3)]::operator ()() const::[lambda() (instance 7)]::operator ()() const::[lambda(float) (instance 1)], std::array<char *, 2>, 4, TrivialOffsetCalculator<1, unsigned int>, TrivialOffsetCalculator<1, unsigned int>, memory::LoadWithCast<1>, memory::StoreWithCast<1>>(int, T1, T2, T4, T5, T6, T7)"
+    },
+    {
+      "name": "DRAM Frequency",
+      "value": 7.28,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "SM Frequency",
+      "value": 1.82,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Elapsed Cycles",
+      "value": 70559.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 91.54,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "DRAM Throughput",
+      "value": 91.54,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Duration",
+      "value": 38.69,
+      "unit": "us",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L1/TEX Cache Throughput",
+      "value": 18.58,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Cache Throughput",
+      "value": 42.13,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "SM Active Cycles",
+      "value": 62819.39,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Compute (SM) Throughput",
+      "value": 3.11,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Executed Ipc Active",
+      "value": 0.07,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Executed Ipc Elapsed",
+      "value": 0.07,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Issue Slots Busy",
+      "value": 1.76,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Issued Ipc Active",
+      "value": 0.07,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "SM Busy",
+      "value": 1.77,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Local Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Local Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Sector Promotion Misses",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Shared Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Shared Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 319.83,
+      "unit": "Gbyte/s",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Mem Busy",
+      "value": 42.13,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Max Bandwidth",
+      "value": 91.54,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L1/TEX Hit Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Persisting Size",
+      "value": 442.37,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Compression Success Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Compression Ratio",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Compression Input Sectors",
+      "value": 0.0,
+      "unit": "sector",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Hit Rate",
+      "value": 33.65,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Mem Pipes Busy",
+      "value": 3.11,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Block Size",
+      "value": 128.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Grid Size",
+      "value": 1024.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Registers Per Thread",
+      "value": 38.0,
+      "unit": "register/thread",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Shared Memory Configuration Size",
+      "value": 16.38,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Driver Shared Memory Per Block",
+      "value": 1.02,
+      "unit": "Kbyte/block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Dynamic Shared Memory Per Block",
+      "value": 0.0,
+      "unit": "byte/block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Static Shared Memory Per Block",
+      "value": 0.0,
+      "unit": "byte/block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "# SMs",
+      "value": 28.0,
+      "unit": "SM",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Stack Size",
+      "value": 1024.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Threads",
+      "value": 131072.0,
+      "unit": "thread",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "# TPCs",
+      "value": 14.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Uses Green Context",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Waves Per SM",
+      "value": 3.05,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Block Limit SM",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Block Limit Registers",
+      "value": 12.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Block Limit Shared Mem",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Block Limit Warps",
+      "value": 12.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Theoretical Active Warps per SM",
+      "value": 48.0,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Theoretical Occupancy",
+      "value": 100.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Achieved Occupancy",
+      "value": 86.57,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Achieved Active Warps Per SM",
+      "value": 41.55,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Average DRAM Active Cycles",
+      "value": 257781.33,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Total DRAM Elapsed Cycles",
+      "value": 1689600.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Average L1 Active Cycles",
+      "value": 62819.39,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Total L1 Elapsed Cycles",
+      "value": 1846824.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Average L2 Active Cycles",
+      "value": 59782.89,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Total L2 Elapsed Cycles",
+      "value": 1201878.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Average SM Active Cycles",
+      "value": 62819.39,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Total SM Elapsed Cycles",
+      "value": 1846824.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Average SMSP Active Cycles",
+      "value": 61582.54,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Total SMSP Elapsed Cycles",
+      "value": 7387296.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Branch Instructions Ratio",
+      "value": 0.07,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Branch Instructions",
+      "value": 8192.0,
+      "unit": "inst",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Branch Efficiency",
+      "value": 100.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Avg. Divergent Branches",
+      "value": 0.0,
+      "unit": "branches",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::CUDAFunctor_add<float>, std::array<char *, 3>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "DRAM Frequency",
+      "value": 7.29,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "SM Frequency",
+      "value": 1.82,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Elapsed Cycles",
+      "value": 47070.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 89.88,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "DRAM Throughput",
+      "value": 89.88,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Duration",
+      "value": 25.82,
+      "unit": "us",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L1/TEX Cache Throughput",
+      "value": 25.98,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Cache Throughput",
+      "value": 35.93,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "SM Active Cycles",
+      "value": 37989.82,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Compute (SM) Throughput",
+      "value": 3.54,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Executed Ipc Active",
+      "value": 0.1,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Executed Ipc Elapsed",
+      "value": 0.09,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Issue Slots Busy",
+      "value": 2.45,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Issued Ipc Active",
+      "value": 0.11,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "SM Busy",
+      "value": 2.45,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Local Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Local Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Sector Promotion Misses",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Shared Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Shared Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 314.5,
+      "unit": "Gbyte/s",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Mem Busy",
+      "value": 35.93,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Max Bandwidth",
+      "value": 89.88,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L1/TEX Hit Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Persisting Size",
+      "value": 442.37,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Compression Success Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Compression Ratio",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Compression Input Sectors",
+      "value": 0.0,
+      "unit": "sector",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "L2 Hit Rate",
+      "value": 50.41,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Mem Pipes Busy",
+      "value": 3.54,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Block Size",
+      "value": 128.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Grid Size",
+      "value": 1024.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Registers Per Thread",
+      "value": 30.0,
+      "unit": "register/thread",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Shared Memory Configuration Size",
+      "value": 16.38,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Driver Shared Memory Per Block",
+      "value": 1.02,
+      "unit": "Kbyte/block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Dynamic Shared Memory Per Block",
+      "value": 0.0,
+      "unit": "byte/block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Static Shared Memory Per Block",
+      "value": 0.0,
+      "unit": "byte/block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "# SMs",
+      "value": 28.0,
+      "unit": "SM",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Stack Size",
+      "value": 1024.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Threads",
+      "value": 131072.0,
+      "unit": "thread",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "# TPCs",
+      "value": 14.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Uses Green Context",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Waves Per SM",
+      "value": 3.05,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Block Limit SM",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Block Limit Registers",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Block Limit Shared Mem",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Block Limit Warps",
+      "value": 12.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Theoretical Active Warps per SM",
+      "value": 48.0,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Theoretical Occupancy",
+      "value": 100.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Achieved Occupancy",
+      "value": 86.4,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Achieved Active Warps Per SM",
+      "value": 41.47,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Average DRAM Active Cycles",
+      "value": 169200.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Total DRAM Elapsed Cycles",
+      "value": 1129472.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Average L1 Active Cycles",
+      "value": 37989.82,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Total L1 Elapsed Cycles",
+      "value": 1158398.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Average L2 Active Cycles",
+      "value": 37170.39,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Total L2 Elapsed Cycles",
+      "value": 802008.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Average SM Active Cycles",
+      "value": 37989.82,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Total SM Elapsed Cycles",
+      "value": 1158398.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Average SMSP Active Cycles",
+      "value": 37659.96,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Total SMSP Elapsed Cycles",
+      "value": 4633592.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Branch Instructions Ratio",
+      "value": 0.08,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Branch Instructions",
+      "value": 8192.0,
+      "unit": "inst",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Branch Efficiency",
+      "value": 100.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "Avg. Divergent Branches",
+      "value": 0.0,
+      "unit": "branches",
+      "source": "ncu",
+      "kernel": "void at::vectorized_elementwise_kernel<4, at::AbsFunctor<float>, std::array<char *, 2>, 0>(int, T2, T3)"
+    },
+    {
+      "name": "DRAM Frequency",
+      "value": 7.28,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "SM Frequency",
+      "value": 1.82,
+      "unit": "Ghz",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Elapsed Cycles",
+      "value": 37308.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 68.16,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "DRAM Throughput",
+      "value": 68.16,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Duration",
+      "value": 20.48,
+      "unit": "us",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "L1/TEX Cache Throughput",
+      "value": 16.34,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "L2 Cache Throughput",
+      "value": 29.19,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "SM Active Cycles",
+      "value": 28661.18,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Compute (SM) Throughput",
+      "value": 14.95,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Executed Ipc Active",
+      "value": 0.59,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Executed Ipc Elapsed",
+      "value": 0.49,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Issue Slots Busy",
+      "value": 12.99,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Issued Ipc Active",
+      "value": 0.62,
+      "unit": "inst/cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "SM Busy",
+      "value": 14.95,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Local Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Local Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "L2 Sector Promotion Misses",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Shared Memory Spilling Requests",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Shared Memory Spilling Request Overhead",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Memory Throughput",
+      "value": 238.03,
+      "unit": "Gbyte/s",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Mem Busy",
+      "value": 29.19,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Max Bandwidth",
+      "value": 68.16,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "L1/TEX Hit Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "L2 Persisting Size",
+      "value": 442.37,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "L2 Compression Success Rate",
+      "value": 0.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "L2 Compression Ratio",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "L2 Compression Input Sectors",
+      "value": 0.0,
+      "unit": "sector",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "L2 Hit Rate",
+      "value": 3.58,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Mem Pipes Busy",
+      "value": 8.85,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Block Size",
+      "value": 512.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Grid Size",
+      "value": 84.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Registers Per Thread",
+      "value": 26.0,
+      "unit": "register/thread",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Shared Memory Configuration Size",
+      "value": 16.38,
+      "unit": "Kbyte",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Driver Shared Memory Per Block",
+      "value": 1.02,
+      "unit": "Kbyte/block",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Dynamic Shared Memory Per Block",
+      "value": 2.05,
+      "unit": "Kbyte/block",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Static Shared Memory Per Block",
+      "value": 16.0,
+      "unit": "byte/block",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "# SMs",
+      "value": 28.0,
+      "unit": "SM",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Stack Size",
+      "value": 1024.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Threads",
+      "value": 43008.0,
+      "unit": "thread",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "# TPCs",
+      "value": 14.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Uses Green Context",
+      "value": 0.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Waves Per SM",
+      "value": 1.0,
+      "unit": "",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Block Limit SM",
+      "value": 16.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Block Limit Registers",
+      "value": 4.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Block Limit Shared Mem",
+      "value": 5.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Block Limit Warps",
+      "value": 3.0,
+      "unit": "block",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Theoretical Active Warps per SM",
+      "value": 48.0,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Theoretical Occupancy",
+      "value": 100.0,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Achieved Occupancy",
+      "value": 109.71,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Achieved Active Warps Per SM",
+      "value": 52.66,
+      "unit": "warp",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Average DRAM Active Cycles",
+      "value": 101557.33,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Total DRAM Elapsed Cycles",
+      "value": 893952.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Average L1 Active Cycles",
+      "value": 28661.18,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Total L1 Elapsed Cycles",
+      "value": 961744.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Average L2 Active Cycles",
+      "value": 23465.56,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Total L2 Elapsed Cycles",
+      "value": 635310.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Average SM Active Cycles",
+      "value": 28661.18,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Total SM Elapsed Cycles",
+      "value": 961744.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Average SMSP Active Cycles",
+      "value": 28862.05,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Total SMSP Elapsed Cycles",
+      "value": 3846976.0,
+      "unit": "cycle",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Branch Instructions Ratio",
+      "value": 0.12,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Branch Instructions",
+      "value": 57089.0,
+      "unit": "inst",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Branch Efficiency",
+      "value": 99.63,
+      "unit": "%",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    },
+    {
+      "name": "Avg. Divergent Branches",
+      "value": 1.51,
+      "unit": "branches",
+      "source": "ncu",
+      "kernel": "void at::reduce_kernel<512, 1, at::ReduceOp<float, at::func_wrapper_t<float, at::MaxNanFunctor<float>>, unsigned int, float, 4, 4>>(T3)"
+    }
+  ],
+  "warnings": []
+}
